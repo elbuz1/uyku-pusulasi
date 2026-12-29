@@ -1,0 +1,17 @@
+﻿Kisi,Kural (ölçeklenmiş değerler),Agirlik
+en_emin_hata,Alkol (birim) > 0.63,0.2058
+en_emin_hata,Sigara: Hayır <= 0.00,0.1102
+en_emin_hata,0.00 < Sigara: Evet <= 1.00,0.0919
+en_emin_hata,Yaş <= -0.89,0.07
+en_emin_hata,-0.17 < Egzersiz (gün/hafta) <= 0.90,-0.0196
+en_emin_hata,Cinsiyet: Kadın <= 0.00,0.0089
+en_emin_hata,0.00 < Cinsiyet: Erkek <= 1.00,-0.006
+en_emin_hata,Yatış saati <= -0.98,-0.0053
+dogru_pozitif,Alkol (birim) > 0.63,0.2104
+dogru_pozitif,Sigara: Hayır <= 0.00,0.1111
+dogru_pozitif,0.00 < Sigara: Evet <= 1.00,0.0863
+dogru_pozitif,-1.24 < Egzersiz (gün/hafta) <= -0.17,0.0498
+dogru_pozitif,Yatış saati > 0.80,0.0378
+dogru_pozitif,-0.89 < Yaş <= 0.01,-0.0371
+dogru_pozitif,Uyku süresi (saat) <= -0.57,0.0117
+dogru_pozitif,0.03 < Kafein (mg) <= 0.90,0.0099

@@ -1,0 +1,7 @@
+﻿Karsilastirma,"b (A dogru, B yanlis)","c (A yanlis, B dogru)",istatistik,p_degeri,yontem,Sonuc
+KNN vs Lojistik Regresyon,144,120,2.0038,0.1569,ki-kare,Fark anlamlı değil (H0 reddedilemez)
+KNN vs SVM,110,107,0.0184,0.892,ki-kare,Fark anlamlı değil (H0 reddedilemez)
+KNN vs Karar Agaci,163,129,3.7295,0.0535,ki-kare,Fark anlamlı değil (H0 reddedilemez)
+KNN vs Random Forest,98,101,0.0201,0.8873,ki-kare,Fark anlamlı değil (H0 reddedilemez)
+KNN vs Gradient Boosting,108,117,0.2844,0.5938,ki-kare,Fark anlamlı değil (H0 reddedilemez)
+KNN vs Yapay Sinir Agi,120,106,0.7478,0.3872,ki-kare,Fark anlamlı değil (H0 reddedilemez)

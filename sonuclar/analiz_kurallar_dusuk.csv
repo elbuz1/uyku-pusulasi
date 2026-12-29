@@ -1,0 +1,9 @@
+﻿Kural (EĞER ...),SONUÇ,Destek,Güven,Lift
+"Alkol: var, Egzersiz: haftada 0-1, Kafein: 50mg+",Derin uyku: düşük (<%45),0.053,0.828,3.31
+"Alkol: var, Kafein: yok, Sigara: evet",Derin uyku: düşük (<%45),0.06,0.771,3.09
+"Alkol: var, Sigara: evet",Derin uyku: düşük (<%45),0.111,0.694,2.78
+"Alkol: var, Egzersiz: haftada 0-1, Sigara: evet",Derin uyku: düşük (<%45),0.055,0.641,2.56
+"Alkol: var, Kafein: 50mg+",Derin uyku: düşük (<%45),0.069,0.554,2.21
+"Alkol: var, Yaş: 30 altı",Derin uyku: düşük (<%45),0.053,0.533,2.13
+"Alkol: var, Yatış: gece 01:00 sonrası",Derin uyku: düşük (<%45),0.062,0.519,2.07
+"Alkol: var, Egzersiz: haftada 0-1",Derin uyku: düşük (<%45),0.106,0.511,2.04

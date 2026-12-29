@@ -1,0 +1,10 @@
+﻿Durum,AUC,AUC_std,Fark
+Tüm özellikler,0.9753,0.009,0.0
+- study_hours_per_day,0.6964,0.0863,-0.2789
+- social_media_hours,0.9663,0.0125,-0.0091
+- netflix_hours,0.969,0.0129,-0.0063
+- attendance_percentage,0.9723,0.0098,-0.0031
+- sleep_hours,0.9684,0.0135,-0.0069
+- exercise_frequency,0.9672,0.0135,-0.0082
+- mental_health_rating,0.9495,0.0191,-0.0259
+- diet_quality,0.9746,0.0101,-0.0008

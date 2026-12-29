@@ -1,0 +1,8 @@
+﻿Adim,Islem,Ozellik,p_degeri
+1,Çıkar,parental_education_level,0.86867
+2,Çıkar,internet_quality,0.82011
+3,Çıkar,part_time_job,0.87479
+4,Çıkar,age,0.69197
+5,Çıkar,gender,0.50545
+6,Çıkar,extracurricular_participation,0.12395
+7,DUR (hepsi anlamlı),diet_quality,0.01983

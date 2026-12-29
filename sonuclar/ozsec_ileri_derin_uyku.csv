@@ -1,0 +1,6 @@
+﻿Adim,Islem,Ozellik,p_degeri
+1,Ekle,Alcohol consumption,0.0
+2,Ekle,Smoking status,1e-05
+3,Ekle,Exercise frequency,9e-05
+4,Ekle,Age,0.02782
+5,DUR,Caffeine consumption,0.25113

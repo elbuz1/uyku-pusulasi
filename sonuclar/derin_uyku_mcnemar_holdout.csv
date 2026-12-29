@@ -1,0 +1,7 @@
+﻿Karsilastirma,"b (A dogru, B yanlis)","c (A yanlis, B dogru)",istatistik,p_degeri,yontem,Sonuc
+Random Forest vs Lojistik Regresyon,11,5,5.0,0.2101,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Random Forest vs KNN,8,10,8.0,0.8145,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Random Forest vs SVM,6,5,5.0,1.0,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Random Forest vs Karar Agaci,3,8,3.0,0.2266,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Random Forest vs Gradient Boosting,5,9,5.0,0.424,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Random Forest vs Yapay Sinir Agi,7,2,2.0,0.1797,kesin (binom),Fark anlamlı değil (H0 reddedilemez)

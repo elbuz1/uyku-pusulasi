@@ -1,0 +1,7 @@
+﻿Karsilastirma,"b (A dogru, B yanlis)","c (A yanlis, B dogru)",istatistik,p_degeri,yontem,Sonuc
+Lojistik Regresyon vs KNN,16,6,6.0,0.0525,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Lojistik Regresyon vs SVM,3,2,2.0,1.0,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Lojistik Regresyon vs Karar Agaci,23,6,8.8276,0.003,ki-kare,Fark anlamlı (H0 red)
+Lojistik Regresyon vs Random Forest,8,5,5.0,0.5811,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Lojistik Regresyon vs Gradient Boosting,9,3,3.0,0.146,kesin (binom),Fark anlamlı değil (H0 reddedilemez)
+Lojistik Regresyon vs Yapay Sinir Agi,7,6,6.0,1.0,kesin (binom),Fark anlamlı değil (H0 reddedilemez)

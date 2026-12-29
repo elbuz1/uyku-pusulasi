@@ -1,0 +1,5 @@
+﻿Set,Ozellik_sayisi,Test_AUC,CV_AUC,CV_AUC_std,Ozellikler
+Tüm özellikler,8,0.8766,0.8636,0.076,"Age, Sleep duration, Yatis saati, Caffeine consumption, Alcohol consumption, Exercise frequency, Gender, Smoking status"
+İleriye doğru,4,0.8772,0.853,0.0874,"Alcohol consumption, Smoking status, Exercise frequency, Age"
+Geriye doğru,4,0.8772,0.853,0.0874,"Age, Alcohol consumption, Exercise frequency, Smoking status"
+RFECV,7,0.8785,0.855,0.0829,"Age, Yatis saati, Caffeine consumption, Alcohol consumption, Exercise frequency, Gender, Smoking status"

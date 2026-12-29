@@ -1,0 +1,8 @@
+﻿Model,Tur,Dogruluk,Duyarlilik,Ozgulluk,Kesinlik,F1,MCC,AUC,PR_AUC,TP,TN,FP,FN
+Lojistik Regresyon,Siniflandirici,0.605,0.6869,0.5248,0.5862,0.6326,0.2144,0.6786,0.6677,68,53,48,31
+KNN,Siniflandirici,0.59,0.5455,0.6337,0.5934,0.5684,0.1798,0.6375,0.623,54,64,37,45
+SVM,Siniflandirici,0.6,0.5859,0.6139,0.5979,0.5918,0.1998,0.6634,0.6488,58,62,39,41
+Karar Agaci,Siniflandirici,0.57,0.5455,0.5941,0.5684,0.5567,0.1397,0.6044,0.598,54,60,41,45
+Random Forest,Topluluk,0.61,0.5657,0.6535,0.6154,0.5895,0.22,0.666,0.6671,56,66,35,43
+Gradient Boosting,Topluluk,0.615,0.6162,0.6139,0.61,0.6131,0.23,0.6583,0.6568,61,62,39,38
+Yapay Sinir Agi,Siniflandirici,0.58,0.6364,0.5248,0.5676,0.6,0.1621,0.6591,0.6507,63,53,48,36

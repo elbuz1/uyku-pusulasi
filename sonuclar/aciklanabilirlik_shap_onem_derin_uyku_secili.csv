@@ -1,0 +1,6 @@
+﻿Ozellik,Ortalama_mutlak_SHAP,Ortalama_SHAP
+Alkol (birim),0.1571,0.0496
+Sigara: Hayır,0.0546,-0.009
+Sigara: Evet,0.051,-0.008
+Egzersiz (gün/hafta),0.0506,0.0003
+Yaş,0.0462,-0.0174

@@ -1,0 +1,11 @@
+﻿Kisi,Kural (ölçeklenmiş değerler),Agirlik
+en_emin_hata,0.00 < Sigara: Hayır <= 1.00,-0.0968
+en_emin_hata,Sigara: Evet <= 0.00,-0.0936
+en_emin_hata,Egzersiz (gün/hafta) > 0.90,-0.0797
+en_emin_hata,0.01 < Yaş <= 0.83,-0.0663
+en_emin_hata,-0.67 < Alkol (birim) <= 0.63,0.0271
+dogru_pozitif,Alkol (birim) <= -0.67,-0.1308
+dogru_pozitif,Sigara: Evet <= 0.00,-0.0934
+dogru_pozitif,Yaş <= -0.89,0.0929
+dogru_pozitif,0.00 < Sigara: Hayır <= 1.00,-0.0888
+dogru_pozitif,Egzersiz (gün/hafta) <= -1.24,0.0141

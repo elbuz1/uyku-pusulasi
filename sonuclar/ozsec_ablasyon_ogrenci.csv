@@ -1,0 +1,16 @@
+﻿Durum,AUC,AUC_std,Fark
+Tüm özellikler,0.9737,0.0101,0.0
+- age,0.9736,0.0102,-0.0001
+- study_hours_per_day,0.6833,0.083,-0.2904
+- social_media_hours,0.9634,0.0121,-0.0103
+- netflix_hours,0.9677,0.0118,-0.006
+- attendance_percentage,0.9702,0.0109,-0.0034
+- sleep_hours,0.9658,0.0141,-0.0078
+- exercise_frequency,0.9652,0.0136,-0.0085
+- mental_health_rating,0.9466,0.0191,-0.027
+- gender,0.9739,0.0099,0.0002
+- part_time_job,0.9738,0.0098,0.0001
+- diet_quality,0.9728,0.01,-0.0009
+- parental_education_level,0.9738,0.0101,0.0001
+- internet_quality,0.9741,0.01,0.0004
+- extracurricular_participation,0.9741,0.0091,0.0004

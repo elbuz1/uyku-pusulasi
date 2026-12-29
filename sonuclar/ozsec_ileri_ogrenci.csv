@@ -1,0 +1,10 @@
+﻿Adim,Islem,Ozellik,p_degeri
+1,Ekle,study_hours_per_day,0.0
+2,Ekle,mental_health_rating,0.0
+3,Ekle,exercise_frequency,0.0
+4,Ekle,social_media_hours,0.0
+5,Ekle,sleep_hours,0.0
+6,Ekle,netflix_hours,0.0
+7,Ekle,attendance_percentage,1e-05
+8,Ekle,diet_quality,0.01983
+9,DUR,extracurricular_participation,0.12395

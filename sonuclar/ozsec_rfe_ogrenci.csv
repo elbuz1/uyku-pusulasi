@@ -1,0 +1,20 @@
+﻿Sutun,RFE_sirasi
+study_hours_per_day,1
+social_media_hours,1
+netflix_hours,1
+attendance_percentage,1
+exercise_frequency,1
+sleep_hours,1
+mental_health_rating,1
+diet_quality_Good,1
+parental_education_level_None,1
+extracurricular_participation_Yes,1
+gender_Male,2
+diet_quality_Poor,3
+parental_education_level_Master,4
+part_time_job_Yes,5
+internet_quality_Poor,6
+internet_quality_Good,7
+parental_education_level_High School,8
+gender_Other,9
+age,10

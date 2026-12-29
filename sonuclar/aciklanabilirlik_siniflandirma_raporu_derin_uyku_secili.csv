@@ -1,0 +1,6 @@
+﻿,precision,recall,f1-score,support
+Yüksek,0.873,0.912,0.892,68.0
+Düşük,0.7,0.609,0.651,23.0
+accuracy,0.835,0.835,0.835,0.835
+macro avg,0.787,0.76,0.772,91.0
+weighted avg,0.829,0.835,0.831,91.0

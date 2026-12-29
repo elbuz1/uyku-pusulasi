@@ -1,0 +1,11 @@
+﻿Durum,AUC,AUC_std,Fark
+Tüm özellikler,0.8636,0.076,0.0
+- Age,0.8507,0.069,-0.0129
+- Sleep duration,0.855,0.0829,-0.0085
+- Yatis saati,0.8609,0.0768,-0.0027
+- Caffeine consumption,0.8526,0.0835,-0.0109
+- Alcohol consumption,0.8009,0.0931,-0.0627
+- Exercise frequency,0.843,0.0759,-0.0206
+- Gender,0.8624,0.0792,-0.0011
+- Smoking status,0.8159,0.0955,-0.0477
++ Awakenings (ek),0.8961,0.0639,0.0326

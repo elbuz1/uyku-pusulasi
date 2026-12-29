@@ -1,0 +1,6 @@
+﻿Adim,Islem,Ozellik,p_degeri
+1,Çıkar,Gender,0.96996
+2,Çıkar,Sleep duration,0.78577
+3,Çıkar,Yatis saati,0.25575
+4,Çıkar,Caffeine consumption,0.25113
+5,DUR (hepsi anlamlı),Age,0.02782

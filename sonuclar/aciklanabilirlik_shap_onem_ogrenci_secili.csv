@@ -1,0 +1,11 @@
+﻿Ozellik,Ortalama_mutlak_SHAP,Ortalama_SHAP
+Ders çalışma (saat/gün),2.0039,0.1732
+Ruh sağlığı (1-10),0.8033,0.0512
+Egzersiz (gün/hafta),0.4513,0.0523
+Sosyal medya (saat),0.4478,0.0729
+Dizi/film (saat),0.3503,0.016
+Uyku (saat),0.3412,0.0023
+Derse devam (%),0.2635,0.0076
+Beslenme: Fair,0.0911,0.019
+Beslenme: Good,0.0858,0.0143
+Beslenme: Poor,0.001,0.0001

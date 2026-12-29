@@ -1,0 +1,101 @@
+﻿Kural (EĞER ...),SONUÇ,Destek,Güven,Lift
+"Egzersiz: haftada 3+, Kafein: 50mg+, Sigara: hayır",Derin uyku: yüksek,0.064,1.0,1.33
+"Egzersiz: haftada 3+, Sigara: hayır, Yaş: 50+",Derin uyku: yüksek,0.082,1.0,1.33
+"Alkol: yok, Sigara: evet, Yatış: gece 01:00 sonrası",Derin uyku: yüksek,0.069,0.969,1.29
+"Alkol: yok, Sigara: hayır, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.184,0.965,1.29
+"Alkol: yok, Kafein: 50mg+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.058,0.963,1.28
+"Alkol: yok, Egzersiz: haftada 3+, Sigara: hayır",Derin uyku: yüksek,0.146,0.957,1.28
+"Alkol: yok, Sigara: hayır, Yaş: 50+",Derin uyku: yüksek,0.095,0.956,1.27
+"Egzersiz: haftada 3+, Sigara: hayır",Derin uyku: yüksek,0.257,0.943,1.26
+"Alkol: yok, Egzersiz: haftada 3+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.135,0.938,1.25
+"Egzersiz: haftada 3+, Sigara: hayır, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.164,0.937,1.25
+"Alkol: yok, Kafein: 50mg+, Uyku: 8 saat+",Derin uyku: yüksek,0.058,0.929,1.24
+"Alkol: yok, Uyku: 7 saatten az",Derin uyku: yüksek,0.055,0.926,1.23
+"Alkol: var, Egzersiz: haftada 3+, Sigara: hayır",Derin uyku: yüksek,0.111,0.926,1.23
+"Alkol: yok, Yatış: 23:00 öncesi, Yaş: 30 altı",Derin uyku: yüksek,0.055,0.926,1.23
+"Egzersiz: haftada 3+, Kafein: 50mg+",Derin uyku: yüksek,0.082,0.925,1.23
+"Alkol: yok, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.212,0.923,1.23
+"Kafein: 50mg+, Sigara: hayır, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.053,0.923,1.23
+"Alkol: yok, Egzersiz: haftada 3+",Derin uyku: yüksek,0.206,0.921,1.23
+"Alkol: yok, Kafein: 50mg+, Sigara: hayır",Derin uyku: yüksek,0.102,0.92,1.23
+"Egzersiz: haftada 3+, Kafein: yok, Sigara: hayır",Derin uyku: yüksek,0.173,0.918,1.22
+"Kafein: yok, Sigara: hayır, Yaş: 50+",Derin uyku: yüksek,0.117,0.914,1.22
+"Alkol: yok, Kafein: 50mg+",Derin uyku: yüksek,0.164,0.914,1.22
+"Sigara: hayır, Uyku: 8 saat+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.069,0.912,1.22
+"Sigara: hayır, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.248,0.911,1.21
+"Egzersiz: haftada 3+, Sigara: hayır, Uyku: 8 saat+",Derin uyku: yüksek,0.088,0.909,1.21
+"Alkol: yok, Kafein: yok, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.131,0.908,1.21
+"Alkol: yok, Kafein: 50mg+, Sigara: evet",Derin uyku: yüksek,0.062,0.903,1.2
+"Alkol: yok, Egzersiz: haftada 3+, Yaş: 50+",Derin uyku: yüksek,0.062,0.903,1.2
+"Alkol: yok, Uyku: 8 saat+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.058,0.897,1.2
+"Sigara: hayır, Yatış: 23:00 öncesi, Yaş: 50+",Derin uyku: yüksek,0.058,0.897,1.2
+"Alkol: yok, Yaş: 50+",Derin uyku: yüksek,0.148,0.893,1.19
+"Alkol: yok, Egzersiz: haftada 3+, Kafein: yok",Derin uyku: yüksek,0.148,0.893,1.19
+"Alkol: yok, Sigara: hayır",Derin uyku: yüksek,0.352,0.893,1.19
+"Alkol: yok, Yatış: gece 01:00 sonrası, Yaş: 50+",Derin uyku: yüksek,0.053,0.889,1.19
+"Kafein: yok, Sigara: hayır, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.159,0.889,1.19
+"Alkol: yok, Kafein: 50mg+, Yaş: 30 altı",Derin uyku: yüksek,0.064,0.879,1.17
+Alkol: yok,Derin uyku: yüksek,0.504,0.877,1.17
+"Egzersiz: haftada 0-1, Sigara: hayır, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.062,0.875,1.17
+"Alkol: yok, Kafein: yok, Sigara: hayır",Derin uyku: yüksek,0.197,0.873,1.16
+"Alkol: yok, Kafein: yok, Yaş: 50+",Derin uyku: yüksek,0.088,0.87,1.16
+"Kafein: 50mg+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.066,0.857,1.14
+"Sigara: hayır, Yatış: 23:00 öncesi, Yaş: 30 altı",Derin uyku: yüksek,0.053,0.857,1.14
+"Alkol: yok, Egzersiz: haftada 0-1, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.051,0.852,1.14
+"Alkol: yok, Egzersiz: haftada 0-1, Yaş: 50+",Derin uyku: yüksek,0.062,0.848,1.13
+"Egzersiz: haftada 3+, Uyku: 8 saat+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.062,0.848,1.13
+"Alkol: yok, Egzersiz: haftada 0-1, Kafein: 50mg+",Derin uyku: yüksek,0.086,0.848,1.13
+"Alkol: yok, Kafein: yok",Derin uyku: yüksek,0.268,0.846,1.13
+"Kafein: 50mg+, Uyku: 8 saat+",Derin uyku: yüksek,0.073,0.846,1.13
+"Egzersiz: haftada 3+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.181,0.845,1.13
+"Kafein: yok, Sigara: hayır",Derin uyku: yüksek,0.299,0.844,1.13
+"Alkol: yok, Egzersiz: haftada 3+, Sigara: evet",Derin uyku: yüksek,0.06,0.844,1.12
+"Alkol: yok, Sigara: evet",Derin uyku: yüksek,0.153,0.841,1.12
+Yatış: 23:00 öncesi,Derin uyku: yüksek,0.288,0.833,1.11
+"Egzersiz: haftada 3+, Uyku: 8 saat+, Yaş: 50+",Derin uyku: yüksek,0.055,0.833,1.11
+Sigara: hayır,Derin uyku: yüksek,0.549,0.832,1.11
+"Egzersiz: haftada 3+, Kafein: yok, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.142,0.831,1.11
+"Uyku: 8 saat+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.086,0.83,1.11
+"Alkol: yok, Sigara: hayır, Uyku: 8 saat+",Derin uyku: yüksek,0.106,0.828,1.1
+"Egzersiz: haftada 3+, Yatış: gece 01:00 sonrası",Derin uyku: yüksek,0.073,0.825,1.1
+"Alkol: yok, Egzersiz: haftada 3+, Uyku: 8 saat+",Derin uyku: yüksek,0.062,0.824,1.1
+"Sigara: hayır, Uyku: 8 saat+, Yaş: 50+",Derin uyku: yüksek,0.062,0.824,1.1
+"Egzersiz: haftada 3+, Yaş: 50+",Derin uyku: yüksek,0.113,0.823,1.1
+Egzersiz: haftada 3+,Derin uyku: yüksek,0.325,0.821,1.09
+"Egzersiz: haftada 3+, Kafein: yok, Yatış: gece 01:00 sonrası",Derin uyku: yüksek,0.071,0.821,1.09
+"Yatış: 23:00 öncesi, Yaş: 30 altı",Derin uyku: yüksek,0.069,0.816,1.09
+"Egzersiz: haftada 3+, Uyku: 8 saat+",Derin uyku: yüksek,0.117,0.815,1.09
+"Alkol: yok, Egzersiz: haftada 0-1, Sigara: hayır",Derin uyku: yüksek,0.155,0.814,1.09
+"Kafein: yok, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.184,0.814,1.08
+"Sigara: hayır, Uyku: 8 saat+",Derin uyku: yüksek,0.188,0.81,1.08
+"Alkol: yok, Uyku: 8 saat+",Derin uyku: yüksek,0.168,0.809,1.08
+"Alkol: yok, Egzersiz: haftada 0-1",Derin uyku: yüksek,0.212,0.807,1.08
+"Alkol: var, Egzersiz: haftada 3+, Uyku: 8 saat+",Derin uyku: yüksek,0.055,0.806,1.08
+"Kafein: 50mg+, Sigara: hayır",Derin uyku: yüksek,0.153,0.802,1.07
+"Alkol: yok, Sigara: evet, Yaş: 50+",Derin uyku: yüksek,0.053,0.8,1.07
+"Sigara: hayır, Yaş: 50+",Derin uyku: yüksek,0.157,0.798,1.06
+"Alkol: var, Kafein: yok, Sigara: hayır",Derin uyku: yüksek,0.102,0.793,1.06
+"Kafein: yok, Uyku: 8 saat+, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.051,0.793,1.06
+"Alkol: yok, Yatış: gece 01:00 sonrası",Derin uyku: yüksek,0.135,0.792,1.06
+"Alkol: yok, Egzersiz: haftada 0-1, Sigara: evet",Derin uyku: yüksek,0.058,0.788,1.05
+"Kafein: yok, Uyku: 8 saat+, Yaş: 50+",Derin uyku: yüksek,0.058,0.788,1.05
+"Alkol: var, Sigara: hayır, Uyku: 8 saat+",Derin uyku: yüksek,0.082,0.787,1.05
+"Egzersiz: haftada 0-1, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.073,0.786,1.05
+"Alkol: var, Sigara: hayır, Yatış: 23:00 öncesi",Derin uyku: yüksek,0.064,0.784,1.05
+"Egzersiz: haftada 3+, Kafein: yok",Derin uyku: yüksek,0.223,0.783,1.04
+"Alkol: yok, Yaş: 30 altı",Derin uyku: yüksek,0.135,0.782,1.04
+"Alkol: yok, Kafein: yok, Sigara: evet",Derin uyku: yüksek,0.071,0.78,1.04
+"Egzersiz: haftada 3+, Kafein: yok, Yaş: 50+",Derin uyku: yüksek,0.086,0.78,1.04
+"Yatış: 23:00 öncesi, Yaş: 50+",Derin uyku: yüksek,0.062,0.778,1.04
+"Alkol: yok, Sigara: evet, Uyku: 8 saat+",Derin uyku: yüksek,0.062,0.778,1.04
+"Kafein: yok, Yaş: 50+",Derin uyku: yüksek,0.146,0.776,1.04
+"Kafein: yok, Sigara: hayır, Uyku: 8 saat+",Derin uyku: yüksek,0.1,0.776,1.03
+"Egzersiz: haftada 3+, Kafein: yok, Uyku: 8 saat+",Derin uyku: yüksek,0.084,0.776,1.03
+"Kafein: yok, Yatış: gece 01:00 sonrası, Yaş: 50+",Derin uyku: yüksek,0.053,0.774,1.03
+"Alkol: yok, Sigara: hayır, Yaş: 30 altı",Derin uyku: yüksek,0.102,0.767,1.02
+"Alkol: yok, Kafein: yok, Yatış: gece 01:00 sonrası",Derin uyku: yüksek,0.071,0.762,1.02
+"Alkol: yok, Egzersiz: haftada 0-1, Uyku: 8 saat+",Derin uyku: yüksek,0.077,0.761,1.01
+"Sigara: hayır, Yaş: 30 altı",Derin uyku: yüksek,0.137,0.756,1.01
+Uyku: 7 saatten az,Derin uyku: yüksek,0.075,0.756,1.01
+"Kafein: 50mg+, Yaş: 30 altı",Derin uyku: yüksek,0.075,0.756,1.01
+Uyku: 8 saat+,Derin uyku: yüksek,0.274,0.752,1.0

@@ -1,0 +1,117 @@
+{
+  "veri_seti": "ogrenci",
+  "model": "Lojistik Regresyon",
+  "ayarlar": {
+    "model__C": "1",
+    "model__class_weight": "None"
+  },
+  "sayisal": [
+    "study_hours_per_day",
+    "social_media_hours",
+    "netflix_hours",
+    "attendance_percentage",
+    "sleep_hours",
+    "exercise_frequency",
+    "mental_health_rating"
+  ],
+  "kategorik": [
+    "diet_quality"
+  ],
+  "siniflar": [
+    "60 ve üstü",
+    "60 altı"
+  ],
+  "esik": 0.48,
+  "aralik": {
+    "study_hours_per_day": {
+      "min": 0.0,
+      "max": 8.3,
+      "medyan": 3.5
+    },
+    "social_media_hours": {
+      "min": 0.0,
+      "max": 7.2,
+      "medyan": 2.5
+    },
+    "netflix_hours": {
+      "min": 0.0,
+      "max": 5.4,
+      "medyan": 1.8
+    },
+    "attendance_percentage": {
+      "min": 56.0,
+      "max": 100.0,
+      "medyan": 84.4
+    },
+    "sleep_hours": {
+      "min": 3.2,
+      "max": 10.0,
+      "medyan": 6.5
+    },
+    "exercise_frequency": {
+      "min": 0.0,
+      "max": 6.0,
+      "medyan": 3.0
+    },
+    "mental_health_rating": {
+      "min": 1.0,
+      "max": 10.0,
+      "medyan": 5.0
+    },
+    "diet_quality": {
+      "secenekler": [
+        "Fair",
+        "Good",
+        "Poor"
+      ],
+      "en_sik": "Fair"
+    }
+  },
+  "satir_sayisi": 1000,
+  "oof_esik_0.5": {
+    "Dogruluk": 0.925,
+    "Duyarlilik": 0.8321,
+    "Ozgulluk": 0.9611,
+    "Kesinlik": 0.8927,
+    "F1": 0.8614,
+    "MCC": 0.811,
+    "AUC": 0.9763,
+    "PR_AUC": 0.9484,
+    "TP": 233,
+    "TN": 692,
+    "FP": 28,
+    "FN": 47
+  },
+  "oof_secilen_esik": {
+    "Dogruluk": 0.928,
+    "Duyarlilik": 0.8464,
+    "Ozgulluk": 0.9597,
+    "Kesinlik": 0.891,
+    "F1": 0.8681,
+    "MCC": 0.8192,
+    "AUC": 0.9763,
+    "PR_AUC": 0.9484,
+    "TP": 237,
+    "TN": 691,
+    "FP": 29,
+    "FN": 43
+  },
+  "kfold_tum_ozellikler": {
+    "Dogruluk": 0.919,
+    "Dogruluk_std": 0.03,
+    "Duyarlilik": 0.8,
+    "Duyarlilik_std": 0.0678,
+    "Ozgulluk": 0.9653,
+    "Ozgulluk_std": 0.0256,
+    "Kesinlik": 0.902,
+    "Kesinlik_std": 0.0672,
+    "F1": 0.8465,
+    "F1_std": 0.0578,
+    "MCC": 0.7956,
+    "MCC_std": 0.0774,
+    "AUC": 0.9737,
+    "AUC_std": 0.0106,
+    "PR_AUC": 0.943,
+    "PR_AUC_std": 0.0255
+  }
+}

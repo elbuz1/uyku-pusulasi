@@ -1,0 +1,36 @@
+{
+  "Lojistik Regresyon": {
+    "model__C": "0.1",
+    "model__class_weight": "None"
+  },
+  "KNN": {
+    "model__n_neighbors": "25",
+    "model__weights": "distance"
+  },
+  "SVM": {
+    "model__C": "10",
+    "model__class_weight": "None",
+    "model__gamma": "0.01"
+  },
+  "Karar Agaci": {
+    "model__class_weight": "None",
+    "model__max_depth": "5",
+    "model__min_samples_leaf": "10"
+  },
+  "Random Forest": {
+    "model__class_weight": "None",
+    "model__max_depth": "10",
+    "model__min_samples_leaf": "5"
+  },
+  "Gradient Boosting": {
+    "model__learning_rate": "0.03",
+    "model__max_depth": "2",
+    "model__n_estimators": "300"
+  },
+  "Yapay Sinir Agi": {
+    "model__dropout": "0.4",
+    "model__gizli_katmanlar": "(16,)",
+    "model__l2": "0.01",
+    "model__ogrenme_orani": "0.001"
+  }
+}

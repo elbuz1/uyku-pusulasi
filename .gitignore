@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Anahtarlar
+.env
+
+# Uygulamanin gunlugu
+api_gunluk.txt
+
+# PyInstaller ciktilari
+build/
+dist/
+*.spec
+
+# Editor
+.vscode/
+.idea/
+
+# Lisansi yeniden paylasima acik degil, Kaggle'dan indirilir
+data/Sleep_Efficiency.csv

@@ -1,0 +1,17 @@
+﻿Kisi,Kural (ölçeklenmiş değerler),Agirlik
+en_emin_hata,Dizi/film (saat) > 0.71,0.1005
+en_emin_hata,-0.15 < Ruh sağlığı (1-10) <= 0.91,-0.0725
+en_emin_hata,-0.71 < Uyku (saat) <= 0.01,0.0378
+en_emin_hata,Beslenme: Good <= 0.00,-0.0245
+en_emin_hata,0.01 < Sosyal medya (saat) <= 0.61,0.0193
+en_emin_hata,-0.72 < Ders çalışma (saat/gün) <= -0.04,0.0178
+en_emin_hata,Beslenme: Fair <= 0.00,0.0148
+en_emin_hata,-1.02 < Egzersiz (gün/hafta) <= -0.03,0.0118
+dogru_pozitif,Ders çalışma (saat/gün) <= -0.72,0.5923
+dogru_pozitif,Ruh sağlığı (1-10) <= -0.86,0.1549
+dogru_pozitif,Sosyal medya (saat) > 0.61,0.0951
+dogru_pozitif,Egzersiz (gün/hafta) <= -1.02,0.0901
+dogru_pozitif,-0.71 < Uyku (saat) <= 0.01,0.0239
+dogru_pozitif,-0.76 < Dizi/film (saat) <= -0.03,-0.0221
+dogru_pozitif,Beslenme: Fair <= 0.00,0.0205
+dogru_pozitif,Beslenme: Poor <= 0.00,-0.0132
